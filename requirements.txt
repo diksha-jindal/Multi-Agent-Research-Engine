@@ -4,6 +4,9 @@ langchain-core>=0.2.0
 langchain-community>=0.2.0
 langchain-openai>=0.1.0
 
+# Groq (free LLM provider)
+langchain-groq>=0.2.0
+
 # OpenAI
 openai>=1.30.0
 
@@ -41,3 +44,6 @@ pydantic>=2.5.0
 
 # Optional (for advanced parsing / HTML cleanup)
 html5lib>=1.1
+
+# Web app framework
+streamlit>=1.30.0
